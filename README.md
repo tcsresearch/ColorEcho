@@ -1,4 +1,4 @@
-<img src="https://github.com/tcsresearch/ColorEcho/blob/main/ColorEcho-Logo.png">
+<img src="https://github.com/tcsresearch/ColorEcho/blob/main/ColorEcho_Logo.jpg">
 
 # ColorEcho
 <ul>
