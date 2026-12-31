@@ -35,7 +35,13 @@ cecho() {
                 
 	#### Default case.
              #   *) local text="$1"
-             *) local text="Usage: cecho <color> <text> - text must be inside double quotes."
+             *)
+                if [ -n "$1" ]; then
+                    echo "cecho: unknown color '$1'. Valid colors: black, red, lightred, green, lightgreen, brownorange, yellow, blue, lightblue, purple, lightpurple, cyan, lightcyan, white, lightgray, lightgrey, darkgray, darkgrey" >&2
+                    return 1
+                fi
+                local text="Usage: cecho <color> <text> - text must be inside double quotes."
+                ;;
         esac
         [ -z "$text" ] && local text="$color$2${code}0m"
         echo -e "$text"
