@@ -19,6 +19,14 @@
 <hr>
 
 <p>
+ Update 12/31/2026: 
+ <ul>
+  <li> Added ColorTerm-Setup-v4.sh and fixed up a few bugs.   [TESTING] </li>
+  <li> Merged a patch submitted by fuyangxie.  Fixes incorrect output when specifying an invalid color. [TESTING] </li>
+ </ul>
+ </p>
+ 
+<p>
  Update 10/26/2026: 
  <ul>
   <li> Added ColorTerm-Setup.sh, ColorTerm-Setup-2.sh, ColorTerm-Setup.bfunc, and Cecho-Wrapper.sh.   [TESTING] </li>
