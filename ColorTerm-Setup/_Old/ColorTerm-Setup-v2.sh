@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# ColorTerm-Setup.sh
+# ColorTerm-Setup-v2.sh
 # This adds export for all 16 colors.
 
 # shellcheck disable=SC2163
