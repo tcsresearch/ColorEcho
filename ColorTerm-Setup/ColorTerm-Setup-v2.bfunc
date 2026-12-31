@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# ColorTerm-Setup.sh
+# ColorTerm-Setup-v2.bfunc
 # This adds export for all 16 colors.
 
 
@@ -96,28 +96,3 @@ usage() {
     echo "Usage: $0 [EnableColors | DisableColors | UnsetColors]"
     exit 1
 }
-
-
-###################################################################################################
-# Main Program #                                                                                  #
-###################################################################################################
-
-# Ensure at least one argument is passed
-if [ $# -eq 0 ]; then
-    usage
-fi
-
-# Dynamically call the function if it matches our allowed list
-case "$1" in
-    EnableColors|DisableColors|UnsetColors)
-        # Call the function directly by the name provided in the argument
-        "$1"
-        ;;
-    *)
-        echo "Invalid option: $1"
-        usage
-        ;;
-esac
-
-# Example output to demonstrate the current state
-# echo -e "${RED}This text is conditionally red.${NC}"
